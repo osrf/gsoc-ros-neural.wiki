@@ -1,11 +1,16 @@
 ## Contact Info
 * Name: Steve Ataucuri
 * Country: Peru
+* Degree: BS in Computer Science & Electronics and Automatization 
 * Email : lord.ataucuri@ucsp.edu.pe 
 
 ## GSoC project
-* [Project Proposal](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/stonescenter/5878405773918208)
-* Repository [gsoc-ros-neural/steve](https://github.com/jacquelinekay/gsoc-ros-neural/tree/master)
+* Project Overview: [Abstract](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/stonescenter/5878405773918208)
+* Repository: [gsoc-ros-neural/steve](https://github.com/jacquelinekay/gsoc-ros-neural/tree/steve)
 * Mentors: Jackie Kay, Esteve Fernandez
+* Project Plan: [Timeline](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/Timeline)
 
 ## My Status Reports
+***  
+ * [Report-0 Bonding Period](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSoC-2015-Steve-Ataucuri-R0)
+
