@@ -9,6 +9,7 @@
 
 * Installing all ROS platform (Indigo)
 * Reading URDF,SDF, Xacro formats
+* Reading about ros_control 
 
 ## What will I be working on next week? 
 * I will spend a week more on understandig ROS Controls, Transmission
