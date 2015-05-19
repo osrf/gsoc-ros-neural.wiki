@@ -17,6 +17,7 @@ Tasks:
 
 ### 6/1-6/7
 * Write program to parse Mindwave packets in Linux based on communication protocol.
+* Acquiring the Attention and Meditation eSense values from the data stream
 
 ### 6/8-6/14
 * Implement messages for Mindwave communication with ROS.
