@@ -8,19 +8,23 @@
   * Understanding the URDF, SDF, Xacro format
   * Read about Mindwave protocol.
 
-## What did i do this week?
+## What did I do these weeks?
 
 * Installing all ROS platform (Indigo)
 * Reading URDF,SDF, Xacro formats
 * Reading about ros_control 
 * Do Gazebo tutorials
 * This week have not finished yet
+* Install and play with turtlebot package
+* Install quacopter package
+* Asking to Fedex to free the devices from customs.
 
 ## What will I be working on next week? 
 * I will spend a week more on understandig ROS Controls, Transmission.
 * By next week my main goal is to clearly understand all URDF, SDF, Xacro format and Meshlab
 * Tracking the Mindwave device and see if it has arrived to my country
 * I will read more Mindwave protocol
+* Understanding ros_control 
 
 ## Did I meet with any stumbling blocks?
 * I don't understand very well ros_control    
