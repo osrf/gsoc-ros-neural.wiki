@@ -29,3 +29,4 @@
 ## Did I meet with any stumbling blocks?
 * I don't understand very well ros_control    
 * At the moment I’m not blocked.
+* What kind of roslunch method do I will use? Ros service call spawn or model database method
