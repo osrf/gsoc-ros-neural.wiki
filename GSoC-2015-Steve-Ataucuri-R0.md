@@ -16,7 +16,8 @@
 * Do Gazebo tutorials
 * This week have not finished yet
 * Install and play with turtlebot package
-* Install quacopter package
+* Install and playing with quacopter package
+* Install turtlebot, turtlebot_teleop package and understanding how it works 
 * Asking to Fedex to free the devices from customs.
 
 ## What will I be working on next week? 
