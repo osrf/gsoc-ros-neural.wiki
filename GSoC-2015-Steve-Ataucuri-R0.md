@@ -19,6 +19,7 @@
 * Install and playing with quacopter package
 * Install turtlebot, turtlebot_teleop package and understanding how it works 
 * Asking to Fedex to free the devices from customs.
+* Reading the Neurosky protocol
 
 ## What will I be working on next week? 
 * I will spend a week more on understandig ROS Controls, Transmission.
