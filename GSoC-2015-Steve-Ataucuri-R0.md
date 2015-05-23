@@ -9,7 +9,6 @@
   * Read about Mindwave protocol.
 
 ## What did I do these weeks?
-
 * Installing all ROS platform (Indigo)
 * Reading URDF,SDF, Xacro formats
 * Reading about ros_control 
@@ -18,8 +17,9 @@
 * Install and play with turtlebot package
 * Install and playing with quacopter package
 * Install turtlebot, turtlebot_teleop package and understanding how it works 
-* Asking to Fedex to free the devices from customs.
+* Free and pick up the mindwave device from fedex/customs
 * Reading the Neurosky protocol
+* Read Mindwave dongle Communication protocol
 
 ## What will I be working on next week? 
 * I will spend a week more on understandig ROS Controls, Transmission.
