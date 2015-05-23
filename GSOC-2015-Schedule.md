@@ -7,6 +7,7 @@ Tasks:
 * Read ROS/Gazebo documentation.
 * Do ROS/Gazebo tutorials.
 * Read about Mindwave protocol.
+* Read about Dongle communication protocol
 * Jackie and Esteve: Order Mindwave for Steve.
 * Everyone: Decide on which robot to use in the demo (Turtlebot? Drone?).
 * Everyone: Finalize schedule.
