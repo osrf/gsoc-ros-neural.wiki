@@ -3,8 +3,8 @@
 * I setup a blog  [blog](http://stonescenter.wordpress.com)
 * I wrote a parser according to the Mindwave protocol for usb dongle. It is called mindwave_node.py
 * I tested the Mindwave in Windows with their own software
-* I ordered other device Mindwave mobile version to work it
-* 
+* I ordered other device Mindwave mobile version to work with bluetooth rather than RF 
+
 ## What will I be working on next week? 
 * I want to display logs and improving the parser
 * Fix bugs that come up along away
