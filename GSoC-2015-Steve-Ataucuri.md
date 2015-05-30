@@ -11,6 +11,7 @@
 * Project Plan: [Timeline](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSOC-2015-Schedule)
 
 ## My Status Reports
-***  
+
  * [Report-0 Bonding Period](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSoC-2015-Steve-Ataucuri-R0)
+ * [Report-1 ](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSoC-2015-Steve-Ataucuri-R1)
 
