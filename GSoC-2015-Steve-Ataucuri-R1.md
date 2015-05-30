@@ -12,4 +12,5 @@
 * I will create ROS message.
 
 ## Did I meet with any stumbling blocks?
-* I have a problem with Mindwave, it seems not be working fine, I couldn't get the bytes that I need it. I tested in Windows with their own software that it comes but it has poor signal and it doesn't connect.  
+* I have a problem with Mindwave, it seems not be working fine, I couldn't get the bytes that I need it. I used their own software in windows, and I installed their Manager software and Thing Gear Connector server, it connected during some two seconds and disconnect it and more than 2 hours I didn't get any signals.
+* I will look any solutions
