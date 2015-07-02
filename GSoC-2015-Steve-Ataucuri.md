@@ -11,7 +11,7 @@
 * Project Plan: [Timeline](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSOC-2015-Schedule)
 
 ## Documentation
-Please go to [Timeline](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSOC-2015-Schedule)
+Please go to [Timeline](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo)
 ## My Status Reports
 
  * [Report-0 Bonding Period](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSoC-2015-Steve-Ataucuri-R0)
