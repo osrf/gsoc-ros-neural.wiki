@@ -1,31 +1,9 @@
-# gsoc-ros-neural
-Repository for the GSOC 2015 Neural Interfaces for ROS project, sponsored by OSRF.
-
-### Student Info ###
-* Student Name: Steve Ataucuri Cruz
-* Organization: Open Source Robotics Foundation
-* Mentor's name: Jackie Kay, Esteve Fernandez
-* Project title: Neural Interfaces for ROS/Gazebo project
-* Project link: http://www.google-melange.com/gsoc/project/details/google/gsoc2015/stonescenter/5878405773918208
-* Additional information: stonescenter.wordpress.com
-* Wiki page: You can see additional info at [Wiki](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSoC-2015-Steve-Ataucuri)
-
-### What is this repository for? ###
-  
-The main goal of this project is create a ros package, driver plugin library and virtual sensors to be used into Gazebo context which will be able to communicate with The Mindwave device to ROS 
-
 #### Dependencies ####
 In order to be able to run the nodes, it is necessary, at first, clone or install some packages:
 * apt-get install libbluetooth-dev
 * pip install pyserial
 * pip install pybluez
 * If you use python 2.7 install : pip install enum34
-
-### What contain folders? ###
-
-* **mindwave_driver:** driver of Mindwave and files of the node
-* **mindwave_teleop:** package to start teleop the turtlebot robot into Gazebo
-* **mindwave_msgs:** a share ros message to nodes
 
 #### Summary of set up ####
  
@@ -55,7 +33,7 @@ Run the preconfigured launch file and please be sure pair your bluetooth usb don
         </node>
 </launch>
 ```
-## Gazebo simulator
+## Gazebo Simulator
 I am working with virtual robots and need to install Gazebo. Open other terminal
 
 ```
@@ -87,9 +65,17 @@ It will launch and run nodes with a topic called `/mindwave`. Then you need to s
 $ roslaunch mindwave_teleop turtle_teleop.launch
 ```
 
+### Tunning threshold
 
+If you want to adjust threshold levels you can change it in `turtle_teleop.launch` file. These values are to moving the robot, for example when you raise meditation_threshold values more higher than 70 the robot turns to left with a angular velocity of 1.5.   	
 
+```
+<node pkg="mindwave_teleop" type="turtlebot_teleop_mindwave.py" name="turtle_teleop_mindwave"  output="screen">
+		<param name="scale_linear" value="0.5" type="double"/>
+		<param name="scale_angular" value="1.5" type="double"/>
+		<param name="meditation_threshold" value="70" type="int"/>
+		<param name="attention_threshold" value="30" type="int"/>
+		<remap from="turtle_teleop_mindwave/cmd_vel" to="cmd_vel_mux/input/teleop"/>
+</node>
 
-### Contacts ###
-
-Steve Ataucuri: lord.ataucuri@ucsp.edu.pe
+```
