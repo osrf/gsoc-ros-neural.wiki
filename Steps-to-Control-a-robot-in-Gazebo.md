@@ -19,6 +19,11 @@ $ source dev/setup.bash
 $ catkin_make --pkg mindwave_driver mindwave_teleop install 
 ```
 ### Steps to run ###
+I have created a demo a little demo. 
+
+[![Controlled Robot a robot with your main](http://img.youtube.com/vi/yKUW4nC0fC4/0.jpg)](https://youtu.be/yKUW4nC0fC4)
+
+The EEG headset I am using to analyze my brainwaves is the Neurosky Mindwave Mobile.
 
 #### Mindwave Setup #### 
 
