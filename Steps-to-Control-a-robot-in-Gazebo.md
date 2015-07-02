@@ -1,11 +1,11 @@
-#### Dependencies ####
+### Dependencies ###
 In order to be able to run the nodes, it is necessary, at first, clone or install some packages:
 * apt-get install libbluetooth-dev
 * pip install pyserial
 * pip install pybluez
 * If you use python 2.7 install : pip install enum34
 
-#### Summary of set up ####
+### Summary of set up ###
  
 ```
 $ mkdir catkin_ws
@@ -20,7 +20,7 @@ $ catkin_make --pkg mindwave_driver mindwave_teleop install
 ```
 ### Steps to run ###
 
-## Mindwave Setup 
+#### Mindwave Setup #### 
 
 Run the preconfigured launch file and please be sure pair your bluetooth usb dongle before run and change it in launch file their `addr` of Mindwave headset:
 
@@ -45,7 +45,7 @@ $ source /opt/ros/indigo/setup.bash
 $ roslaunch turtlebot_gazebo turtlebot_world.launch
 ```
 
-## Triggering Signals 
+### Triggering Signals ###
 To move a robot If I Concentrate the robot goes fordward, If I meditate the robot turn to left.
 
 You need to trigger the right signals in your mind to control a robot. 
@@ -65,7 +65,7 @@ It will launch and run nodes with a topic called `/mindwave`. Then you need to s
 $ roslaunch mindwave_teleop turtle_teleop.launch
 ```
 
-### Tunning threshold
+### Tunning threshold ###
 
 If you want to adjust threshold levels you can change it in `turtle_teleop.launch` file. These values are to moving the robot, for example when you raise meditation_threshold values more higher than 70 the robot turns to left with a angular velocity of 1.5.   	
 
