@@ -1,8 +1,6 @@
 ## Contact Info
 * Name: Steve Ataucuri
 * Country: Peru
-* Degree: BS in Computer Science & Electronics and Automatization 
-* Email : lord.ataucuri@ucsp.edu.pe 
 
 ## GSoC project
 * Project Overview: [Abstract](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/stonescenter/5878405773918208)
