@@ -12,5 +12,5 @@
 
 ## Is there any blocking issue? 
 * No, but I could not research about clustering methods over EEG signals, I will need more time o do it, I will read these next weeks to know about techiques and methods. 
-* I think about other great idea but it is related to the first idea over clustering and classified data over EEG signals. Think about if the user concentrate over a point into a cartesian and the algoritm find this point. if we could get all near points of the desired point, we could move an arm with cartesian pose using inverse kinematics to convert those Cartesian pose to arm joint angles. 
+* I think about other great idea but it is related to the first idea over clustering and classified data over EEG signals. Think about if the user concentrate over a point into a cartesian plane and the algoritm find this point. if we could get all near points of the desired point, we could move an arm with cartesian pose using inverse kinematics to convert those Cartesian pose to arm joint angles. 
 
