@@ -5,5 +5,6 @@ Tried to move the robotiq hand Looking for how to execute the  planned trajector
 ## What am I going to achieve for next week?
 * Continue improving moveit parameters to move the arm and the hand to a desired pose.
 * Fix some bugs of moveit
+
 ## Is there any blocking issue?
 * Yes, I have some problems with the config parameters of moveit, it crashes many times I think the reason is the urdf and xacro  files and controllers.
