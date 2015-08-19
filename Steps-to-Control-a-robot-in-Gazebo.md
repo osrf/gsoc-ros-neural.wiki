@@ -10,13 +10,13 @@ In order to be able to run the nodes, it is necessary, at first, clone or instal
 ```
 $ mkdir catkin_ws
 $ cd catkin_ws
-$ catkin_init_workspace
 $ mkdir src
 $ cd src 
-$ git clone https://github.com/jacquelinekay/gsoc-ros-neural.git 
-$ cd gsoc-ros-neural
+$ catkin_init_workspace
+$ git clone https://github.com/osrf/gsoc-ros-neural.git 
+$ cd ~/catkin_ws
+$ catkin_make  
 $ source dev/setup.bash
-$ catkin_make --pkg mindwave_driver mindwave_teleop install 
 ```
 ### Steps to run ###
 I have created a little demo. 
