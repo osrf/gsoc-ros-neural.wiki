@@ -1,11 +1,11 @@
-### Dependencies ###
+# Dependencies 
 In order to be able to run the nodes, it is necessary, at first, clone or install some packages:
 * apt-get install libbluetooth-dev
 * pip install pyserial
 * pip install pybluez
 * If you use python 2.7 install : pip install enum34
 
-### Summary of set up ###
+# Summary of set up 
  
 ```
 $ mkdir catkin_ws
@@ -18,14 +18,14 @@ $ cd ~/catkin_ws
 $ catkin_make  
 $ source dev/setup.bash
 ```
-### Steps to run ###
+# Steps
 I have created a little demo. 
 
 [![Controlled Robot a robot with your main](http://img.youtube.com/vi/yKUW4nC0fC4/0.jpg)](https://youtu.be/yKUW4nC0fC4)
 
 The EEG headset I am using to analyze my brainwaves is the Neurosky Mindwave Mobile.
 
-#### Mindwave Setup Driver #### 
+## Mindwave Setup Driver
 
 Run the launch file and be sure pair your bluetooth usb dongle with your Ubunto before run and change by your mac address of Mindwave Mobile headset:
 
@@ -33,7 +33,7 @@ Run the launch file and be sure pair your bluetooth usb dongle with your Ubunto 
 $ roslaunch mindwave_driver bluetooth_start.launch addr:=20:68:9D:70:CA:96
 ```
 
-## Moving the Turtlebot into Gazebo Simulator
+### Moving the Turtlebot into Gazebo Simulator
 I am working with virtual robots you need to install Gazebo simulator. Open other terminal
 
 ```
@@ -46,7 +46,7 @@ $ source /opt/ros/indigo/setup.bash
 $ roslaunch turtlebot_gazebo turtlebot_world.launch
 ```
 
-### Triggering Signals ###
+### Triggering Signals
 To move a robot If I Concentrate the robot goes fordward, If I meditate the robot turn to left.
 
 You need to trigger the right signals in your mind to control a robot. 
