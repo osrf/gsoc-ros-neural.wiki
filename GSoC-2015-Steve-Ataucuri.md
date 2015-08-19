@@ -1,15 +1,16 @@
 ## Contact Info
 * Name: Steve Ataucuri
+* mail: lord.ataucuri@ucsp.edu.pe
 * Country: Peru
 
 ## GSoC project
 * Project Overview: [Abstract](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/stonescenter/5878405773918208)
-* Repository: [gsoc-ros-neural/steve](https://github.com/jacquelinekay/gsoc-ros-neural/tree/steve)
+* Repository: [gsoc-ros-neural/steve](https://github.com/osrf/gsoc-ros-neural/)
 * Mentors: Jackie Kay, Esteve Fernandez
 * Project Plan: [Timeline](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSOC-2015-Schedule)
 
-## Documentation
-Please go to [Doc](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo)
+## Steps-by-Steps
+Please go to [Steps](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo)
 ## My Status Reports
 
  * [Report-0 Bonding Period](https://github.com/jacquelinekay/gsoc-ros-neural/wiki/GSoC-2015-Steve-Ataucuri-R0)
