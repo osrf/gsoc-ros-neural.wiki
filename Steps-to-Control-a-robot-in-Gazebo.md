@@ -25,26 +25,22 @@ I have created a little demo.
 
 The EEG headset I am using to analyze my brainwaves is the Neurosky Mindwave Mobile.
 
-#### Mindwave Setup #### 
+#### Mindwave Setup Driver #### 
 
-Run the preconfigured launch file and please be sure pair your bluetooth usb dongle before run and change it in launch file their `addr` of Mindwave headset:
+Run the launch file and be sure pair your bluetooth usb dongle with your Ubunto before run and change by your mac address of Mindwave Mobile headset:
 
 ```
-<launch>
-        <node name="mindwave" pkg="mindwave_driver" type="mindwave_node.py" 
-       output="screen" required="true">
-          <!-- please change address of your bluetooth -->
-          <param name="addr" value="20:68:9D:70:CA:96" />
-        </node>
-</launch>
+$ roslaunch mindwave_driver bluetooth_start.launch addr:=20:68:9D:70:CA:96
 ```
-## Gazebo Simulator
-I am working with virtual robots and need to install Gazebo. Open other terminal
+
+## Moving the Turtlebot into Gazebo Simulator
+I am working with virtual robots you need to install Gazebo simulator. Open other terminal
 
 ```
 $ sudo apt-get install ros-indigo-turtlebot-simulator
 ```
-run a world in Gazebo
+
+run a world into Gazebo
 ```
 $ source /opt/ros/indigo/setup.bash
 $ roslaunch turtlebot_gazebo turtlebot_world.launch
@@ -61,10 +57,12 @@ You need to trigger the right signals in your mind to control a robot.
 Now you need to turn headset it and run launch file in other terminal:
 
 ```
-$ roslaunch mindwave_driver bluetooth_start.launch
+$ roslaunch mindwave_driver bluetooth_start.launch addr:=20:68:9D:70:CA:96
 ```
 
-It will launch and run nodes with a topic called `/mindwave`. Then you need to start the teleoperation package to traduce your medittation and concentration values to angular and lineal velocities.
+It will launch and run nodes with a topic called `/mindwave`.
+
+Then you need to start the teleoperation package to traduce your medittation and concentration values to angular and lineal velocities.
 
 ```
 $ roslaunch mindwave_teleop turtle_teleop.launch
@@ -72,7 +70,7 @@ $ roslaunch mindwave_teleop turtle_teleop.launch
 
 ### Tunning threshold ###
 
-If you want to adjust threshold levels you can change it in `turtle_teleop.launch` file. These values are to moving the robot, for example when you raise meditation_threshold values more higher than 70 the robot turns to left with a angular velocity of 1.5.   	
+If you want to adjust threshold levels you can change it in `turtle_teleop.launch` file. These values are important to move any robot, for example when you raise meditation_threshold values more higher than 70 the robot turns to left with a angular velocity of 1.5.   	
 
 ```
 <node pkg="mindwave_teleop" type="turtlebot_teleop_mindwave.py" name="turtle_teleop_mindwave"  output="screen">
@@ -84,3 +82,4 @@ If you want to adjust threshold levels you can change it in `turtle_teleop.launc
 </node>
 
 ```
+
