@@ -47,15 +47,66 @@ Now you can use the mindwave headset to move the arm over a predefined trajector
 
 ```
 <launch>
+  <!-- the first trajectory goal-->
+  <arg name="pick" default="pick.csv" />
+  <!-- the second trajectory goal -->
+  <arg name="place" default="place.csv" />
+
   <!-- Start service node of execution of trajectories -->
   <include file="$(find mindwave_execute_trajectory)/launch/start_service.launch"/>
 
   <node pkg ="mindwave_teleop" type="reproduce_trajectory_node" name="reproduce_trajectory_node"
         output="screen">
-     <param name="attention_threshold" value="50" type="int"/>
-     <param name="meditation_threshold" value="80" type="int"/>
+	    <param name="attention_threshold" value="40" type="int"/>
+	   	<param name="meditation_threshold" value="65" type="int"/>
+	   	<param name="pick" type="string" value="$(arg pick)" />
+	   	<param name="place" type="string" value="$(arg place)" />
   </node>
+
 </launch>
+
 
 ```
 
+## Changing trajectories
+If you want to change the default trajectories `pick.csv` or `place.csv` declared at `mindwave_teleop/launch/start_demo_arm.launch` file. I have created a litle script to save bag files and convert to a set of points .csv
+
+You need to use Moveit to plan your new trajectory. The way that I am getting this trajectories:
+ 
+```
+$ roslaunch ur10_moveit_config ur10_moveit_planning_execution.launch  sim:=true limited:=true
+```
+Open other terminal:
+
+```
+$ roslaunch ur10_mooveit_config moveit_rviz.launch config:=true
+```
+
+Now, you need to run this launch while moveit plans/executes the trajectory to save in bags files under  "mindwave_execute_trajectory/bags" directory, open other terminal:
+
+```
+$ roslaunch mindwave_teleop follow_trajectory.launch 
+```
+It will save a bag file of the jointstates of your robot arm, then you need to convert to set of points(if you don't like my trajectory don't worry you can generate your own trajectory)
+
+```
+$ python scripts/read_bagfile.py bags/trajectory_your_date.bag
+```
+It will generate something similar to "output-join-states.csv" in the current directory. This is the new trajectory that you can replace the rosparam with the new `place.csv` , it just needs to do once time.
+
+```
+<launch>
+  <!-- the first trajectory goal-->
+  <arg name="pick" default="pick.csv" />
+  <!-- the second trajectory goal -->
+  <arg name="place" default="place.csv" />
+
+  <!-- Start service node of execution of trajectories -->
+  <include file="$(find mindwave_execute_trajectory)/launch/start_service.launch"/>
+   .
+   .
+   .
+</launch>
+```
+
+With all these information you can use the mindwave to start moving the arm to open/close the hand raising the correct concentration and meditation with threshold values.
