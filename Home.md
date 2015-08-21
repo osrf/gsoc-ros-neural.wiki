@@ -5,11 +5,8 @@
 * MindWave SDK [Neuro Sky](http://developer.neurosky.com/docs/doku.php?id=developer_tools)
 
 ## Documentation
-* [[Writing a good wiki page]]
-
-## Algorithms
-
-## Other topics
+* Control the [turtlebot and quadcopter] (https://github.com/osrf/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo)
+* Moving a [robot arm] (https://github.com/osrf/gsoc-ros-neural/wiki/Moving-an-Arm-manipulator)
 
 ### Google Summer of Code
 
