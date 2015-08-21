@@ -109,4 +109,4 @@ It will generate something similar to "output-join-states.csv" in the current di
 </launch>
 ```
 
-With all these information you can use the mindwave to start moving the arm to open/close the hand raising the correct concentration and meditation with threshold values.
+With all these information you can use the mindwave to start moving the arm to open/close the hand raising the correct concentration and meditation values.
