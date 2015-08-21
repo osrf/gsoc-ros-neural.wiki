@@ -73,13 +73,20 @@ $ roslaunch mindwave_teleop turtle_teleop.launch
 If you want to adjust threshold levels you can change it in `turtle_teleop.launch` file. These values are important to move any robot, for example when you raise meditation_threshold values more higher than 70 the robot turns to left with a angular velocity of 1.5.   	
 
 ```
-<node pkg="mindwave_teleop" type="turtlebot_teleop_mindwave.py" name="turtle_teleop_mindwave"  output="screen">
+<launch>
+	<arg name="addr" />
+	<node name="mindwave" pkg="mindwave_driver" type="mindwave_node.py" output="screen">
+	  <param name="addr" value="$(arg addr)" />
+	</node>
+	
+	<node pkg="mindwave_teleop" type="turtlebot_teleop_mindwave.py" name="turtle_teleop_mindwave"  output="screen">
 		<param name="scale_linear" value="0.5" type="double"/>
 		<param name="scale_angular" value="1.5" type="double"/>
 		<param name="meditation_threshold" value="70" type="int"/>
 		<param name="attention_threshold" value="30" type="int"/>
 		<remap from="turtle_teleop_mindwave/cmd_vel" to="cmd_vel_mux/input/teleop"/>
-</node>
+	</node>
+</launch>
 
 ```
 
