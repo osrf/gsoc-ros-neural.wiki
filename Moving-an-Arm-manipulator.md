@@ -2,7 +2,7 @@ I have created a little demo of my final result, If you agree with it, We could 
 
 [![Final result GSoC 2015](http://img.youtube.com/vi/G8eB5mz--dA/0.jpg)](https://www.youtube.com/watch?v=G8eB5mz--dA)
 
-Please before start you need to set up the ros package, follow this [steps](https://github.com/osrf/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo#summary-of-set-up) to clone and install the `ros_neural` package.
+Please before start you need to set up the ros package, follow this [steps](https://github.com/osrf/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo#dependencies) to clone and install the `ros_neural` package.
   
 # Mindwave Setup Driver
 
