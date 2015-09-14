@@ -1,6 +1,6 @@
 I have created a little demo of my final result, If you agree with it, We could publish it
 
-[![Final result GSoC 2015](http://img.youtube.com/vi/G8eB5mz--dA/0.jpg)](https://www.youtube.com/watch?v=G8eB5mz--dA)
+[![Final result GSoC 2015](http://img.youtube.com/vi/https://youtu.be/4TJ4hkn5AH4/0.jpg)](https://www.youtube.com/watch?t=1&v=4TJ4hkn5AH4)
 
 Please before start you need to set up the ros package, follow this [steps](https://github.com/osrf/gsoc-ros-neural/wiki/Steps-to-Control-a-robot-in-Gazebo#dependencies) to clone and install the `ros_neural` package.
   
